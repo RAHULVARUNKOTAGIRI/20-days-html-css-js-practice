@@ -1,0 +1,59 @@
+body {
+    height: 100vh;      /* make body take full viewport height */
+    margin:0;            /* remove default margin */
+    display: flex;
+    justify-content: center;   /* center horizontally */
+    align-items: center;      /* center vertically */
+}
+
+.calculator {
+    width: 400px; 
+    display: flex;
+    flex-direction: column;/* arrange children vertically*/
+}
+.calculator-screen {
+    height: 100px;
+    width: 100%;
+    background-color: #252525;
+    color:white;
+    border:none;
+    font-size: 36px;
+    text-align: right;
+    padding-right: 10px;
+    box-sizing: border-box;
+}
+.row1, .row2, .row3, .row4, .row5 {
+    display: flex;         
+}
+
+button {
+    height: 80px;
+    width:25%;
+    background-color: gray;
+    border: 1px solid black;
+    font-size:36px;
+    color:white;
+    cursor: pointer;
+    outline: none;
+}
+
+.equal-sign,.operator {
+    background-color: orange;         
+}
+
+.delete,.all-clear{
+    background-color: red;  
+}
+.equal-sign{
+  width:50%;
+}
+button:hover {
+    background-color: darkgray;
+}
+.operator:hover, .equal-sign:hover {
+    background-color: darkorange;
+}
+.delete:hover, .all-clear:hover {
+    background-color: rgb(229, 33, 33);
+
+}
